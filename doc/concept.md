@@ -31,6 +31,12 @@ The name is intentionally short, distinctive, and not tied to a single monitorin
 
 ## 2. Vision
 
+NAROS 的新愿景是打造一个面向数字化基础设施运维的智能工作台。
+
+Our vision is to build a new, intelligent workbench for digital infrastructure operations.
+
+Starting with network operations, the workbench would connect facts about the infrastructure with records of work and the rules and knowledge engineers use to make decisions.
+
 NAROS is an open-source, standalone AI agent created specifically for network engineers.
 
 Network knowledge is usually fragmented across many systems and formats:
